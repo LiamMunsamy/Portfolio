@@ -1,0 +1,148 @@
+﻿/* Container */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px; /* reduced from 40px */
+    padding: 0 20px; /* tighter horizontal padding */
+    justify-content: center;
+}
+
+/* Card Base */
+.project-card {
+    width: 100%;
+    max-width: 420px;
+    height: 300px;
+    perspective: 1200px;
+    border-radius: 16px;
+}
+
+/* Inner Flip Container */
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s ease;
+    transform-style: preserve-3d;
+}
+
+/* Flip on Hover */
+.project-card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+/* Card Faces */
+.card-front,
+.card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Front Face */
+.card-front {
+    background: #262626;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-back {
+    background: #000;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
+    gap: 20px; /* spacing between image and button */
+}
+
+/* Thumbnail Image */
+.card-thumbnail {
+    width: 100%;
+    max-height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+}
+
+/* Watch Demo Button */
+.watch-demo-btn {
+    padding: 12px 28px;
+    background: #ff3c3c;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(255, 60, 60, 0.4);
+    z-index: 10;
+    text-align: center;
+}
+    .watch-demo-btn:hover {
+        background: #ff5c5c;
+    }
+
+/* Tags */
+.project-tags {
+    margin-top: 10px;
+}
+
+    .project-tags span {
+        display: inline-block;
+        background: rgba(255,60,60,0.1);
+        color: #ff3c3c;
+        font-size: 0.85rem;
+        font-weight: 600;
+        padding: 4px 10px;
+        border-radius: 20px;
+        margin: 3px;
+    }
+@media (max-width: 1100px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.section-title {
+    text-align: center;
+    display: inline-block;
+    margin: 0 auto 50px auto; /* centers the element horizontally */
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #ff3c3c;
+    letter-spacing: 2px;
+    position: relative;
+}
+
+    .section-title::after {
+        content: "";
+        display: block;
+        width: 60%;
+        height: 4px;
+        background: #ff3c3c;
+        margin: 10px auto 0;
+        border-radius: 2px;
+    }
+
+.projects-section {
+    background-color: #1c1c1c;
+    padding: 100px 0;
+    color: #fff;
+}

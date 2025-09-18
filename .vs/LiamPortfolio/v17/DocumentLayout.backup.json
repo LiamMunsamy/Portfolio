@@ -1,0 +1,179 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|c:\\users\\munsa\\source\\repos\\liamportfolio\\views\\projects\\fishinsa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|solutionrelative:views\\projects\\fishinsa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|c:\\users\\munsa\\source\\repos\\liamportfolio\\views\\projects\\logistics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|solutionrelative:views\\projects\\logistics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|c:\\users\\munsa\\source\\repos\\liamportfolio\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|solutionrelative:controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|c:\\users\\munsa\\source\\repos\\liamportfolio\\views\\projects\\nps.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|solutionrelative:views\\projects\\nps.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|c:\\users\\munsa\\source\\repos\\liamportfolio\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|c:\\users\\munsa\\source\\repos\\liamportfolio\\wwwroot\\css\\projects.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|solutionrelative:wwwroot\\css\\projects.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|c:\\users\\munsa\\source\\repos\\liamportfolio\\wwwroot\\js\\projects.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|solutionrelative:wwwroot\\js\\projects.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|c:\\users\\munsa\\source\\repos\\liamportfolio\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|c:\\users\\munsa\\source\\repos\\liamportfolio\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{612609E8-982D-4279-A349-04DBE4123B2D}|LiamPortfolio.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAYwJsAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-15T20:17:48.819Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "projects.js",
+              "DocumentMoniker": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\wwwroot\\js\\projects.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\projects.js",
+              "ToolTip": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\wwwroot\\js\\projects.js",
+              "RelativeToolTip": "wwwroot\\js\\projects.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-15T20:17:17.7Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:385657293:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Logistics.cshtml",
+              "DocumentMoniker": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\Views\\Projects\\Logistics.cshtml",
+              "RelativeDocumentMoniker": "Views\\Projects\\Logistics.cshtml",
+              "ToolTip": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\Views\\Projects\\Logistics.cshtml",
+              "RelativeToolTip": "Views\\Projects\\Logistics.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T11:03:06.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FishInSa.cshtml",
+              "DocumentMoniker": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\Views\\Projects\\FishInSa.cshtml",
+              "RelativeDocumentMoniker": "Views\\Projects\\FishInSa.cshtml",
+              "ToolTip": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\Views\\Projects\\FishInSa.cshtml",
+              "RelativeToolTip": "Views\\Projects\\FishInSa.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T10:58:55.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAHsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-18T10:03:29.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Nps.cshtml",
+              "DocumentMoniker": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\Views\\Projects\\Nps.cshtml",
+              "RelativeDocumentMoniker": "Views\\Projects\\Nps.cshtml",
+              "ToolTip": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\Views\\Projects\\Nps.cshtml",
+              "RelativeToolTip": "Views\\Projects\\Nps.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T09:28:06.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "projects.css",
+              "DocumentMoniker": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\wwwroot\\css\\projects.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\projects.css",
+              "ToolTip": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\wwwroot\\css\\projects.css",
+              "RelativeToolTip": "wwwroot\\css\\projects.css",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAJMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-15T20:14:19.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T09:32:01.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProjectsController.cs",
+              "ToolTip": "C:\\Users\\munsa\\source\\repos\\LiamPortfolio\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T09:26:49.832Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

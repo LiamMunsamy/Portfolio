@@ -1,0 +1,157 @@
+﻿/* Education Section */
+.education-section {
+    padding: 100px 0;
+    background: #0d0d0d;
+    color: #fff;
+}
+
+    .education-section .section-title {
+        font-size: 2.5rem;
+        font-weight: 800;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+        color: #ff3c3c;
+        letter-spacing: 3px;
+        display: inline-block;
+        text-shadow: 0 0 20px rgba(255, 60, 60, 0.8);
+        text-align: center;
+    }
+
+    .education-section .subtitle {
+        color: #aaa;
+        font-size: 1.1rem;
+        margin-bottom: 50px;
+    }
+
+/* Timeline Core */
+.timeline-container {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+    .timeline-container::after {
+        content: '';
+        position: absolute;
+        width: 6px;
+        background-color: #dc2626;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        margin-left: -3px;
+        border-radius: 10px;
+    }
+
+/* Timeline Items */
+.timeline-item {
+    padding: 10px 40px;
+    position: relative;
+    width: 50%;
+    box-sizing: border-box;
+}
+
+    .timeline-item::after {
+        content: '';
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        top: 20px;
+        background-color: #1a1a1a;
+        border: 3px solid #dc2626;
+        border-radius: 50%;
+        z-index: 1;
+    }
+
+.left {
+    left: 0;
+    text-align: right;
+}
+
+.right {
+    left: 50%;
+    text-align: left;
+}
+
+    .right::after {
+        left: -13px;
+    }
+
+.left::after {
+    right: -13px;
+}
+
+/* Timeline Cards */
+.timeline-card {
+    padding: 20px 30px;
+    background-color: #2a2a2a;
+    color: #f3f4f6;
+    position: relative; /* required for canvas */
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    overflow: hidden; /* contain particles */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .timeline-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.7);
+    }
+
+
+    .timeline-card h3 {
+        font-size: 1.25rem;
+        color: #ff3c3c;
+        margin-bottom: 8px;
+    }
+
+    .timeline-card .date {
+        font-size: 0.9rem;
+        color: #aaa;
+        margin-bottom: 10px;
+    }
+
+/* Fade-in Animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+    .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+/* Pulsating Orb */
+.timeline-orb {
+    position: absolute;
+    left: 50%;
+    width: 18px;
+    height: 18px;
+    background: radial-gradient(circle, #ff3c3c 0%, rgba(255,60,60,0) 70%);
+    border-radius: 50%;
+    box-shadow: 0 0 15px #ff3c3c, 0 0 30px #ff3c3c;
+    z-index: 2;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .timeline-container::after {
+        left: 31px;
+    }
+
+    .timeline-item {
+        width: 100%;
+        padding-left: 70px;
+        padding-right: 25px;
+        text-align: left !important;
+    }
+
+        .timeline-item::after {
+            left: 18px;
+        }
+
+    .left, .right {
+        left: 0 !important;
+    }
+}

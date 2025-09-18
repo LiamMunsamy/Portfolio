@@ -1,0 +1,106 @@
+﻿@{
+    ViewBag.Title = "FishInSA - Project Demo";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="project-detail">
+    <div class="project-header">
+        <h1>FishInSA</h1>
+        <p class="project-subtitle">Mobile app: Fishing regulations, species info & geo-location features</p>
+    </div>
+
+    <div class="project-video-container">
+        <video class="project-video" controls>
+            <source src="~/videos/fishinsa.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <div class="project-features">
+        <h3>Key Features & Highlights</h3>
+        <ul>
+            <li>Real-time fishing regulations by location</li>
+            <li>Species identification with images and info</li>
+            <li>Geo-location tagging and map integration</li>
+            <li>Built with Java, Android Studio & Firebase</li>
+        </ul>
+    </div>
+
+    <a href="@Url.Action("Index", "Home")#projects" class="back-btn">← Back to Portfolio</a>
+</div>
+
+<style>
+    .project-detail {
+        min-height: 100vh;
+        background: #1c1c1c;
+        color: #fff;
+        padding: 80px 20px;
+        text-align: center;
+    }
+
+    .project-header h1 {
+        font-size: 3rem;
+        color: #ff3c3c;
+        margin-bottom: 10px;
+    }
+
+    .project-subtitle {
+        font-size: 1.2rem;
+        color: #fff;
+        opacity: 0.8;
+        margin-bottom: 40px;
+    }
+
+    .project-video-container {
+        width: 100%;
+        max-width: 900px;
+        margin: 0 auto 40px auto;
+    }
+
+    .project-video {
+        width: 100%;
+        border-radius: 12px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+        background: #000;
+    }
+
+    .project-features {
+        max-width: 800px;
+        margin: 0 auto 50px auto;
+        text-align: left;
+    }
+
+        .project-features h3 {
+            font-size: 1.8rem;
+            color: #ff3c3c;
+            margin-bottom: 15px;
+        }
+
+        .project-features ul {
+            list-style: disc;
+            padding-left: 20px;
+        }
+
+        .project-features li {
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+
+    .back-btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 28px;
+        background: #ff3c3c;
+        color: #fff;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+        .back-btn:hover {
+            background: #ff5c5c;
+            transform: scale(1.05);
+        }
+</style>
